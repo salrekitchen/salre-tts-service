@@ -1,0 +1,23 @@
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+pydantic==2.5.3
+python-multipart==0.0.6
+
+# Audio processing (for stub and future Chatterbox integration)
+soundfile==0.12.1
+librosa==0.10.1
+numpy==1.24.3
+
+# TODO: Uncomment when integrating real Chatterbox Multilingual
+# Option 1: If available on PyPI
+# resemble-ai==1.0.0
+
+# Option 2: Install from GitHub
+# git+https://github.com/resemble-ai/chatterbox-multilingual.git
+
+# Option 3: If Chatterbox requires PyTorch
+# torch==2.1.0
+# torchaudio==2.1.0
+
+# Optional: For MP3 output instead of WAV
+# pydub==0.25.1
